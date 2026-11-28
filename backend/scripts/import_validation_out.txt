@@ -1,0 +1,102 @@
+
+EXCEL IMPORT VALIDATION REPORT
+Workbook path: C:\Users\gsinc\AppData\Local\Temp\tmp7ody5z3q.xlsx
+
+Sheets read (presence):
+ - batches: Excel rows = 23
+ - classrooms: Excel rows = 14
+ - faculty: Excel rows = 34
+ - faculty_availability: Excel rows = 199
+ - faculty_subject: Excel rows = 63
+ - programs: Excel rows = 2
+ - room_availability: Excel rows = 79
+ - sections: Excel rows = 9
+ - semester_subjects: Excel rows = 29
+ - subjects: Excel rows = 30
+ - timetable_slots: Excel rows = 13
+
+Database counts:
+ - subjects: DB count = 58
+ - faculty: DB count = 62
+ - sections: DB count = 16
+ - classrooms: DB count = 22
+ - timetable_slots: DB count = 12
+ - room_availability: DB count = 0
+ - semester_subjects: DB count = 158
+ - faculty_subject: DB count = 158
+
+Comparison results:
+ - subjects: Excel=30 DB=58 => WARN
+ - faculty: Excel=34 DB=62 => WARN
+ - sections: Excel=9 DB=16 => WARN
+ - classrooms: Excel=14 DB=22 => WARN
+ - timetable_slots: Excel=13 DB=12 => WARN
+ - room_availability: Excel=79 DB=0 => FAIL
+ - semester_subjects: Excel=29 DB=158 => WARN
+ - faculty_subject: Excel=63 DB=158 => WARN
+
+Rows matching target subjects (sample):
+ - Sheet=classrooms Row=1 Cell='available'
+ - Sheet=classrooms Row=9 Cell='lab'
+ - Sheet=classrooms Row=9 Cell='lab'
+ - Sheet=classrooms Row=10 Cell='lab'
+ - Sheet=classrooms Row=10 Cell='lab'
+ - Sheet=classrooms Row=11 Cell='lab'
+ - Sheet=classrooms Row=11 Cell='lab'
+ - Sheet=classrooms Row=12 Cell='lab'
+ - Sheet=classrooms Row=12 Cell='lab'
+ - Sheet=faculty Row=4 Cell='object oriented programming'
+ - Sheet=faculty Row=12 Cell='data visualization'
+ - Sheet=faculty Row=14 Cell='data structures'
+ - Sheet=faculty Row=15 Cell='data structures'
+ - Sheet=faculty Row=22 Cell='data structures'
+ - Sheet=faculty_availability Row=2 Cell='available'
+ - Sheet=faculty_availability Row=3 Cell='available'
+ - Sheet=faculty_availability Row=4 Cell='available'
+ - Sheet=faculty_availability Row=5 Cell='available'
+ - Sheet=faculty_availability Row=6 Cell='available'
+ - Sheet=faculty_availability Row=7 Cell='available'
+ - Sheet=faculty_availability Row=8 Cell='available'
+ - Sheet=faculty_availability Row=9 Cell='available'
+ - Sheet=faculty_availability Row=10 Cell='available'
+ - Sheet=faculty_availability Row=11 Cell='available'
+ - Sheet=faculty_availability Row=12 Cell='available'
+ - Sheet=faculty_availability Row=13 Cell='available'
+ - Sheet=faculty_availability Row=14 Cell='available'
+ - Sheet=faculty_availability Row=15 Cell='available'
+ - Sheet=faculty_availability Row=16 Cell='available'
+ - Sheet=faculty_availability Row=17 Cell='available'
+ - Sheet=faculty_availability Row=18 Cell='available'
+ - Sheet=faculty_availability Row=19 Cell='available'
+ - Sheet=faculty_availability Row=20 Cell='available'
+ - Sheet=faculty_availability Row=21 Cell='available'
+ - Sheet=faculty_availability Row=22 Cell='available'
+ - Sheet=faculty_availability Row=23 Cell='available'
+ - Sheet=faculty_availability Row=24 Cell='available'
+ - Sheet=faculty_availability Row=25 Cell='available'
+ - Sheet=faculty_availability Row=26 Cell='available'
+ - Sheet=faculty_availability Row=27 Cell='available'
+ - Sheet=faculty_availability Row=28 Cell='available'
+ - Sheet=faculty_availability Row=29 Cell='available'
+ - Sheet=faculty_availability Row=30 Cell='available'
+ - Sheet=faculty_availability Row=31 Cell='available'
+ - Sheet=faculty_availability Row=32 Cell='available'
+ - Sheet=faculty_availability Row=33 Cell='available'
+ - Sheet=faculty_availability Row=34 Cell='available'
+ - Sheet=faculty_availability Row=35 Cell='available'
+ - Sheet=faculty_availability Row=36 Cell='available'
+ - Sheet=faculty_availability Row=37 Cell='available'
+
+Specific subject presence in DB:
+ - BCS304: DB matches = 2
+    id=21bd69a6-dbfe-446d-8e14-bcd452d70292 code=BCS304 name=Data Structures & Applications requires_lab=True
+    id=3f587660-d2a7-485c-9043-d1e0fa5b3868 code=BCS304 name=Data Structures & Applications requires_lab=True
+ - BCS306A: DB matches = 2
+    id=79c33378-e722-4cd9-b537-5cd117c10c7b code=BCS306A name=Object Oriented Programming with Java requires_lab=True
+    id=b9a6b381-1708-43bd-bffd-72f30f38c613 code=BCS306A name=Object Oriented Programming with Java requires_lab=True
+ - BCSL305: DB matches = 2
+    id=8ee1875b-23ac-45a7-8e09-f41e926aa579 code=BCSL305 name=Data Structures Laboratory requires_lab=True
+    id=2de2eda5-4d7b-4023-a58e-12268bc39339 code=BCSL305 name=Data Structures Laboratory requires_lab=True
+ - BCS358D: DB matches = 2
+    id=d3dd1781-a03b-458d-9cdd-3b730b2c07b9 code=BCS358D name=Data Visualization with Python requires_lab=True
+    id=bf3d1fda-4397-4885-bae6-6002bf606251 code=BCS358D name=Data Visualization with Python requires_lab=True
